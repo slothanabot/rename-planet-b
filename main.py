@@ -12,7 +12,7 @@ the resentment are both doing the work.
 
 import os
 
-LINE = "Mars is now 'The Group Project': red, dusty, and somehow always one person doing all the work."
+LINE = "Renaming Mars 'The Group Project': red, dusty, and somehow one person doing all the work."
 
 
 def build_line() -> str:
